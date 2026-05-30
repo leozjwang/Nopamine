@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Nopamine",
+  "version": "1.4",
+  "description": "Blocks short-form content loops and tracks daily YouTube consumption metrics universally.",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_title": "Nopamine Dashboard",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.youtube.com/*",
+        "https://*.instagram.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

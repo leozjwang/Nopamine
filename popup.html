@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      width: 220px;
+      padding: 15px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      margin: 0;
+      background-color: #f9f9fb;
+      color: #1d1d1f;
+    }
+    h2 {
+      font-size: 16px;
+      margin-top: 0;
+      margin-bottom: 5px;
+      color: #ff4b4b;
+    }
+    .subtitle {
+      font-size: 11px;
+      color: #86868b;
+      margin-bottom: 15px;
+    }
+    .metric-card {
+      background: #ffffff;
+      border: 1px solid #d2d2d7;
+      border-radius: 8px;
+      padding: 12px;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+    }
+    .time-display {
+      font-size: 28px;
+      font-weight: 700;
+      color: #1d1d1f;
+      margin-bottom: 4px;
+    }
+    .unit {
+      font-size: 12px;
+      color: #86868b;
+      font-weight: 400;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Nopamine</h2>
+  <div class="subtitle">Focus Dashboard</div>
+
+  <div class="metric-card">
+    <div class="time-display" id="time-value">0.0</div>
+    <div class="unit">Minutes Watched Today</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
